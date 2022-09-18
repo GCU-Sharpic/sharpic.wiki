@@ -1,5 +1,3 @@
-# Meeting Report - 22.09.14
-
 **Summary of work**
 
 - **Frontend & Web server - ::BUG::** Error occurs when trying to concatenate web server and react.
