@@ -1,5 +1,3 @@
-# Meeting Report - 22.08.31, WED
-
 **Summary of work**
 
 - **Frontend: Basic functionallity** **::Things done::**: Basic startpage, user page, log-in/register and image upload **::Things to do::**: In conjunction with the Web Server, showing a personal screen **::for each user::**. → Demo 와 최대한 똑같이
