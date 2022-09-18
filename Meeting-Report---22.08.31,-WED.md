@@ -1,17 +1,13 @@
 # Meeting Report - 22.08.31, WED
 
-> **Summary of work**
+**Summary of work**
 
-> 전체적인 부분에서
-
-> Web → App 이식 (Webview 써서 WebApp 형태로 확장할 수 있도록: processing 다 됨. 근데 size 조절 필요) → 이거 할 수 있도록 노력
-
-- > **Frontend: Basic functionallity** **::Things done::**: Basic startpage, user page, log-in/register and image upload **::Things to do::**: In conjunction with the Web Server, showing a personal screen **::for each user::**. → Demo 와 최대한 똑같이
-- > **Web server** **::Things done::**: [Implement login and registration features](https://github.com/GCU-Graduate-Project-Sharpic/Backend/pull/3), [Add image API and Dockerfile for testing](https://github.com/GCU-Graduate-Project-Sharpic/Backend/pull/9), 
+- **Frontend: Basic functionallity** **::Things done::**: Basic startpage, user page, log-in/register and image upload **::Things to do::**: In conjunction with the Web Server, showing a personal screen **::for each user::**. → Demo 와 최대한 똑같이
+- **Web server** **::Things done::**: [Implement login and registration features](https://github.com/GCU-Graduate-Project-Sharpic/Backend/pull/3), [Add image API and Dockerfile for testing](https://github.com/GCU-Graduate-Project-Sharpic/Backend/pull/9), 
                            Added url redirection when session auth fail, Generated connection with frontend. → **::Work properly::**
-- > **Storage (SQL) - ::Things to do::** We are considering **two** methods. **1. Use postgresql database for storage and manage images** (= Create our own storage)
+- **Storage (SQL) - ::Things to do::** We are considering **two** methods. **1. Use postgresql database for storage and manage images** (= Create our own storage)
 2. Google drive API for storage (= Use commercial drive as temporal)
-- > **Super resolution** Image & video super resolution **::Things done::**: Generated Full-flow test sequence. (Run as shell), Connection with Storage Server (using Drive) **::Things to do::**: Connect with storage (**using postgresql**)
+- **Super resolution** Image & video super resolution **::Things done::**: Generated Full-flow test sequence. (Run as shell), Connection with Storage Server (using Drive) **::Things to do::**: Connect with storage (**using postgresql**)
 → 인상적이지 않아도 재밌는거→ opencv 간단하게 processing (색감 조정 등등 다양한 라이브러리 참조)
 
 ---
