@@ -1,10 +1,10 @@
 # Meeting Report - 22.09.14
 
-> **::Summary of work::**
+**Summary of work**
 
-- > **Frontend & Web server - ::BUG::** Error occurs when trying to concatenate web server and react.
+- **Frontend & Web server - ::BUG::** Error occurs when trying to concatenate web server and react.
 The expectation of why the problem arises is related to the `version problem`.
-- > **Storage-Image processing server** For Image super-resolution server
+- **Storage-Image processing server** For Image super-resolution server
 → **Automation process(From download image ~ Super-resolution)**. It can now automatically
     1. **Check** there are some images which *need to be processed*.
        (If image is already upscaled, it also check that state and don't execute upscale method) → **::Done::**     2. Then, **save it into poastgreSQL** rasberry pi server. → **::Bug::** → Upper process currently loop using while True.
