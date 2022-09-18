@@ -3,9 +3,9 @@ Welcome to the Sharpic wiki!
 
 This repository is for the **integration** of the Sharpic project.
 Each funtionallity repository is...  
-For frontend: [Sharpic Web](https://github.com/GCU-Graduate-Project-Sharpic/Frontend)
-For backend: [Sharpic Web server](https://github.com/GCU-Graduate-Project-Sharpic/Backend)
-For RealSR: [Sharpic SR server](https://github.com/GCU-Graduate-Project-Sharpic/ImageSR )
+For frontend: [Sharpic Frontend](https://github.com/GCU-Graduate-Project-Sharpic/Frontend)  
+For backend: [Sharpic Backend](https://github.com/GCU-Graduate-Project-Sharpic/Backend)  
+For RealSR: [Sharpic ImageSR](https://github.com/GCU-Graduate-Project-Sharpic/ImageSR )  
 
 Simple summary of the project:
 This project is a **web application** that allows users to upload images and then apply super resolution to them.  
