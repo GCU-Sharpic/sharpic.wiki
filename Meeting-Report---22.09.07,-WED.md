@@ -1,5 +1,3 @@
-# Meeting Report - 22.09.07, WED
-
 **::Summary of work::**
 
 - **Frontend - IMPROVEMENT** Merged Log-in/Register with Main page. 
