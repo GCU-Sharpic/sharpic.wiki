@@ -1,15 +1,15 @@
 # Meeting Report - 22.09.07, WED
 
-> **::Summary of work::**
+**::Summary of work::**
 
-- > **Frontend - IMPROVEMENT** Merged Log-in/Register with Main page. 
+- **Frontend - IMPROVEMENT** Merged Log-in/Register with Main page. 
 → Refactored http link structure. (sharpic/login and sharpic/signup)
-- > **Web server** The functions of it (User log-in, Register) are implemented.
+- **Web server** The functions of it (User log-in, Register) are implemented.
 However, the test is not yet combined with Frontend.
-- > **Storage server - IMPROVEMENT** Complete the format for PostgreSQL image storage.
+- **Storage server - IMPROVEMENT** Complete the format for PostgreSQL image storage.
 [ id, image_name, image_file, owner(= username), sr ]
 It is easy to test by building a 24-hour server(= Raspberry Pi).
-- > **Super resolution - IMPROVEMENT** Image & Video super resolution
+- **Super resolution - IMPROVEMENT** Image & Video super resolution
 → Apply postgresql and send-receive image with Storage server. (Storage server is run on Raspberry Pi)
 → Import the photo from the server, perform the SR, and then return it to the server. (But yet, No automation)
 
