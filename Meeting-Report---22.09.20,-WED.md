@@ -4,7 +4,14 @@
 The expectation of why the problem arises is related to the `version problem`.
 - **Storage-Image processing server** → Work finished, needs additional function
 
-# Frontend - Web Server: Problem Description
+# Needs of refactor
+The structure of the current code is a bit complicated, but it needs to be improved.
+
+First of all, in the case of the ImageUploader module, we need to change it to use the npm module instead of including the module's source code. This further simplifies the source code and allows us to use the latest modules currently in active development.
+
+Second, all the components and ImageUploader source files are shuffled in the component directory, and we need to refactor it.
+
+# Frontend - Web Server
 
 **Frontend**
 
@@ -13,8 +20,15 @@ Added experimental version of image upload function using axios and form-data.
 Currently, only one image can be uploaded.
 
 In addition, automatic redirect has been added at login and signup.
+---
 
-**Backend Server**
++ The current Backend implementation has multiple duplicate commands that return the same page for the URL routing of the react app.
+In addition, due to the limitation of the redirect implementation of session auth, duplicate calls of session auth can also be checked.
+
+https://stackoverflow.com/questions/27928372/react-router-urls-dont-work-when-refreshing-or-writing-manually  
+It is necessary to clean up the URL routing method by referring to the link above and reimplement the code.
+
+# Backend Server
 
 Fixed an issue where user authentication was not handled properly.
 
