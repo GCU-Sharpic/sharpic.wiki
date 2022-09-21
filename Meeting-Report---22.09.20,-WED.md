@@ -1,7 +1,6 @@
 **::Summary of work::**
 
-- **Frontend & Web server** Error occurs when trying to concatenate web server and react.
-The expectation of why the problem arises is related to the `version problem`.
+- **Frontend & Web server** Error handling when trying to concatenate web server and react. 
 - **Storage-Image processing server** → Work finished, needs additional function
 
 # Needs of refactor
