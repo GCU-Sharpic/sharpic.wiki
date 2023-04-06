@@ -9,7 +9,7 @@
 
 ## 0. New Project Name
 
-Updated Deep Learning based Image Restoration Cloud Services
+Deep Learning based Image Restoration Cloud Services
 
 ## 1. Processing Server Optimization (조현민)
 
