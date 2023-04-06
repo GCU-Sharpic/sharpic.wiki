@@ -7,6 +7,9 @@
 | 3. Backend Improvement | 김범기, 이승철 | April - May |
 
 
+## 0. New Project Name
+
+Updated Deep Learning based Image Restoration Cloud Services
 
 ## 1. Processing Server Optimization (조현민)
 
