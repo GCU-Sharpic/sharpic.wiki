@@ -3,8 +3,8 @@
 | Task | Assignee | Timeline |
 |------|----------|----------|
 | 1. Processing Server Optimization | 조현민 | Ongoing |
-| 2. Web Page Improvement | 가은성 | April - May |
-| 3. Backend Improvement | 김범기, 이승철 | April - May |
+| 2. Backend Improvement | 김범기, 이승철 | April - May |
+| 3. Web Page Improvement | 가은성 | April - May |
 
 
 ## 0. New Project Name
