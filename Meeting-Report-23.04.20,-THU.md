@@ -7,8 +7,16 @@
 
 ### Task 1: Kafka and Database Scanning
 - Assignee: 김범기 & 이승철 
-- Description: ...
-- Status: ...
+- Description: Wrote an experimental code to use CDC technology using Kafka.
+- Status: 
+
+![Screenshot from 2023-04-20 17-10-34](https://user-images.githubusercontent.com/20539422/233304097-ef6b6232-03d3-4a48-b5e3-57856b5eb1da.png)
+
+We tested the use of CDC technology by writing experimental code. 
+
+The test was conducted in a MySQL to MySQL environment and the following repository was created for testing.
+
+<https://github.com/chromato99/kafka-cdc-test>
 
 ### Task 2: Notification Feature
 - Assignee: 가은성
@@ -30,3 +38,7 @@ example image - Chrome push notification on MAC OS
     - Create access permissions for users to access the link, but the backend needs to be completed first.
 
 ### Task 4: JDCS Paper 
+
+<img width="70%" alt="스크린샷 논문1" src="https://user-images.githubusercontent.com/20539422/233304441-727011ce-8abe-405c-b86b-4be1aa8fd880.png">
+
+<img width="70%" alt="스크린샷 논문2" src="https://user-images.githubusercontent.com/20539422/233304557-bc25343d-15fa-4ba0-93a7-2eb5ca2e7daa.png">
